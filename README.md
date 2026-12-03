@@ -2,7 +2,7 @@
 
 These Wolfram Mathematica notebooks accompany the [manuscript](https://zalara.github.io/Papers/The_Core_variety_of_Lower_Degree_Moment_Sequences.pdf) by **Seonguk Yoo and Aljaž Zalar**. Example and theorem numbers refer to the version dated October 8, 2026.
 
-The core variety of a truncated moment sequence is the union of the supports of all its representing measures. All seven examples use bivariate moments through degree six and have $\operatorname{rank} M(3)=9$. In six examples the core variety consists of nine points. In the seventh it contains an entire line.
+The core variety of a truncated moment sequence is the union of the supports of all its representing measures. All seven examples use bivariate moments through degree six and have moment matrix of rank 9. In six examples the core variety consists of nine points. In the seventh it contains an entire line.
 
 ## Irreducible cubics
 
