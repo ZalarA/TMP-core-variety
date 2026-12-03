@@ -25,6 +25,6 @@ Examples 20–25 realize case (ii) of Theorem 17. In each example, the sequence 
 
 1. Download the [repository ZIP](https://github.com/ZalarA/TMP-core-variety/archive/refs/heads/main.zip) and extract it, or download an individual `.nb` file from the links above.
 2. Open the notebook in Wolfram Mathematica. Start a fresh kernel for each notebook. Several notebooks reuse symbols or clear global definitions.
-3. Evaluate input cells in order with **Shift+Enter**. For Example 24, use the explicit assignments for `w` and `u` following `FindInstance` to reproduce the manuscript’s choice $\tau=23938/24013$ (called `w` in the notebook).
+3. Evaluate input cells in order with **Shift+Enter**. 
 
 Some cells display numerical eigenvalues. To check singularity, apply `MatrixRank` or `NullSpace` to the original exact matrix before any numerical conversion.
