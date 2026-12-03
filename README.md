@@ -21,14 +21,6 @@ Examples 20–25 realize case (ii) of Theorem 17. In each example, the sequence 
 
 [Example 29](https://zalara.github.io/Papers/The_Core_variety_of_Lower_Degree_Moment_Sequences.pdf#page=28) uses the [line and circle notebook](Touching%20conic-plus-a-line.nb). The curve is $y(x^2+y^2-2y)=0$. The initial measure places unit mass at four points on the line and five on the circle. Varying the representing measure on the line while keeping the five circle atoms fixed shows why the **entire line** belongs to the core variety. The polynomial $y(2-y)(y-1)^2(2y-1)^2$ is nonnegative on the curve and has integral zero. Its zeros on the curve are precisely the line and the five selected points, as in Theorem 28(ii).
 
-Near the end of the notebook, two consecutive cells assign values to `Mom`. Evaluate the following expression in a new cell immediately after each assignment.
-
-```wolfram
-{MatrixRank[Mom], Length[NullSpace[Mom]]}
-```
-
-The first assignment includes all nine points and gives `{9, 1}`. The second keeps only the five points on the circle and gives `{5, 5}`.
-
 ## Running the notebooks
 
 1. Download the [repository ZIP](https://github.com/ZalarA/TMP-core-variety/archive/refs/heads/main.zip) and extract it, or download an individual `.nb` file from the links above.
